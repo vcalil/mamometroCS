@@ -1,2 +1,2 @@
-demoparser2>=0.2.0
+demoparser2>=0.42.2
 firebase-admin>=6.4.0
